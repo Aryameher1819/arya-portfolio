@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arya Abhisek Meher | Portfolio</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --gold: #d4af37;
+    --bg: #080808;
+    --card: #151515;
+    --text: #ffffff;
+    --muted: #aaaaaa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+}
+
+section {
+    padding: 100px 0;
+    scroll-margin-top: 70px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: rgba(8,8,8,0.96);
+    border-bottom: 1px solid #D4AF3744;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold) !important;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--gold) !important;
+}
+
+.navbar-toggler {
+    background: var(--gold);
+}
+
+/* HOME */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 90px;
+    background:
+    radial-gradient(circle at 80% 30%, #8a6a1d22, transparent 35%),
+    linear-gradient(135deg, #050505, #17130a, #080808);
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 72px);
+    font-weight: 800;
+}
+
+.gold-text {
+    background: linear-gradient(90deg, #B8860B, #FFE8A3, #D4AF37);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.typing {
+    color: var(--gold);
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.hero p {
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+/* PROFILE PHOTO */
+
+.profile-frame {
+    display: inline-block;
+    padding: 9px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    box-shadow: 0 0 30px #D4AF3766;
+}
+
+.profile-photo {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 50%;
+    display: block;
+}
+
+/* BUTTONS */
+
+.btn-gold {
+    background: linear-gradient(90deg, #B8860B, #F5D76E);
+    color: #080808;
+    padding: 13px 27px;
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-gold:hover {
+    color: black;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 25px #D4AF3766;
+}
+
+.btn-outline-gold {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 12px 27px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-outline-gold:hover {
+    background: var(--gold);
+    color: black;
+}
+
+/* SOCIAL ICONS */
+
+.social-icons a {
+    color: var(--gold);
+    font-size: 25px;
+    margin-right: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: white;
+}
+
+/* SECTION TITLES */
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 50px;
+}
+
+.section-title span {
+    color: var(--gold);
+}
+
+/* CARDS */
+
+.luxury-card {
+    background: var(--card);
+    border: 1px solid #D4AF3744;
+    padding: 30px;
+    height: 100%;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.luxury-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    box-shadow: 0 10px 30px #D4AF3722;
+}
+
+.luxury-card i {
+    font-size: 42px;
+    color: var(--gold);
+    margin-bottom: 18px;
+}
+
+.luxury-card h4 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 12px;
+}
+
+.luxury-card p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about-box {
+    background: linear-gradient(135deg, #171717, #11100c);
+    border-left: 3px solid var(--gold);
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.about-box p {
+    color: var(--muted);
+    line-height: 2;
+}
+
+/* CONTACT */
+
+.form-control {
+    background: #171717;
+    border: 1px solid #51472c;
+    padding: 14px;
+    color: white;
+    margin-bottom: 18px;
+}
+
+.form-control::placeholder {
+    color: #999;
+}
+
+.form-control:focus {
+    background: #171717;
+    color: white;
+    border-color: var(--gold);
+    box-shadow: 0 0 8px #D4AF3733;
+}
+
+/* FOOTER */
+
+footer {
+    background: #030303;
+    border-top: 1px solid #D4AF3744;
+    text-align: center;
+    padding: 30px;
+    color: var(--muted);
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: 0.8s;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* LIGHT MODE */
+
+body.light {
+    --bg: #f7f3e9;
+    --card: #ffffff;
+    --text: #242018;
+    --muted: #655e50;
+}
+
+body.light .navbar {
+    background: #fffdf7;
+}
+
+body.light .nav-link {
+    color: #242018 !important;
+}
+
+body.light .hero {
+    background: linear-gradient(135deg, #f7f3e9, #efe2bd);
+}
+
+body.light .about-box {
+    background: white;
+}
+
+body.light .luxury-card {
+    background: white;
+}
+
+body.light .form-control,
+body.light .form-control:focus {
+    background: white;
+    color: #242018;
+}
+
+body.light footer {
+    background: #eee5d1;
+}
+
+body.light .hero h5 {
+    color: #242018;
+}
+
+/* MOBILE */
+
+@media(max-width:768px) {
+    .hero {
+        text-align: center;
+        padding: 120px 0 70px;
+    }
+
+    .profile-photo {
+        width: 220px;
+        height: 220px;
+    }
+
+    .profile-frame {
+        margin-top: 35px;
+    }
+
+    .section-title {
+        font-size: 34px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+<div class="container">
+
+<a class="navbar-brand" href="#home">A.M.</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarMenu">
+
+<ul class="navbar-nav ms-auto align-items-lg-center">
+
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+<li class="nav-item ms-lg-3">
+<button class="btn btn-outline-warning rounded-pill"
+onclick="toggleTheme()" id="themeBtn">
+<i class="bi bi-moon-stars-fill"></i>
+</button>
+</li>
+
+</ul>
+</div>
+</div>
+</nav>
+
+
+<!-- HOME SECTION -->
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-7">
+
+<h5 class="mb-3">WELCOME TO MY PORTFOLIO</h5>
+
+<h1>
+Arya Abhisek<br>
+<span class="gold-text">Meher.</span>
+</h1>
+
+<h3 class="mt-3">
+I'm a <span class="typing" id="typing"></span>
+</h3>
+
+<p class="mt-4">
+A passionate B.Tech Computer Science Engineering student
+interested in technology, web development and creative
+digital experiences. I enjoy learning new skills and
+building innovative ideas.
+</p>
+
+<div class="mt-4">
+
+<button class="btn-gold me-2" onclick="downloadCV()">
+<i class="bi bi-download"></i> Download CV
+</button>
+
+<a href="#contact" class="btn-outline-gold">
+Contact Me <i class="bi bi-arrow-right"></i>
+</a>
+
+</div>
+
+<div class="social-icons mt-4">
+
+<a href="https://github.com/" target="_blank">
+<i class="bi bi-github"></i>
+</a>
+
+<a href="https://linkedin.com/" target="_blank">
+<i class="bi bi-linkedin"></i>
+</a>
+
+<a href="https://instagram.com/" target="_blank">
+<i class="bi bi-instagram"></i>
+</a>
+
+<a href="mailto:techkrrish3@gmail.com">
+<i class="bi bi-envelope-fill"></i>
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-5 text-center">
+
+<div class="profile-frame">
+<img src="./aryuu.jpg"
+alt="Arya Abhisek Meher"
+class="profile-photo">
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+<div class="container">
+
+<h2 class="section-title">
+About <span>Me</span>
+</h2>
+
+<div class="row justify-content-center reveal">
+
+<div class="col-lg-10">
+
+<div class="about-box">
+
+<h3 class="gold-text mb-3">
+Hello! I'm Arya Abhisek Meher.
+</h3>
+
+<p>
+I am a B.Tech Computer Science Engineering student
+with a strong interest in technology and innovation.
+I enjoy exploring new technologies and learning how
+websites and applications are developed.
+</p>
+
+<p>
+I have knowledge of HTML, CSS, JavaScript and Bootstrap.
+Apart from programming, I am also interested in video
+editing and creative digital work.
+</p>
+
+<p>
+I believe in continuous learning, improving my
+problem-solving skills and turning creative ideas
+into reality.
+</p>
+
+<p class="mb-0">
+<strong class="gold-text">My Goal:</strong>
+To become a skilled developer and create useful,
+innovative and meaningful digital experiences.
+</p>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+<div class="container">
+
+<h2 class="section-title">
+My <span>Skills</span>
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4 col-6 reveal">
+<div class="luxury-card text-center">
+<i class="bi bi-filetype-html"></i>
+<h4>HTML</h4>
+<p>Building website structures.</p>
+</div>
+</div>
+
+<div class="col-md-4 col-6 reveal">
+<div class="luxury-card text-center">
+<i class="bi bi-filetype-css"></i>
+<h4>CSS</h4>
+<p>Creating beautiful website designs.</p>
+</div>
+</div>
+
+<div class="col-md-4 col-6 reveal">
+<div class="luxury-card text-center">
+<i class="bi bi-filetype-js"></i>
+<h4>JavaScript</h4>
+<p>Adding interactive features.</p>
+</div>
+</div>
+
+<div class="col-md-4 col-6 reveal">
+<div class="luxury-card text-center">
+<i class="bi bi-bootstrap-fill"></i>
+<h4>Bootstrap</h4>
+<p>Responsive website development.</p>
+</div>
+</div>
+
+<div class="col-md-4 col-6 reveal">
+<div class="luxury-card text-center">
+<i class="bi bi-camera-reels"></i>
+<h4>Video Editing</h4>
+<p>Creative video editing skills.</p>
+</div>
+</div>
+
+<div class="col-md-4 col-6 reveal">
+<div class="luxury-card text-center">
+<i class="bi bi-code-slash"></i>
+<h4>Programming</h4>
+<p>Learning coding and problem solving.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+<div class="container">
+
+<h2 class="section-title">
+Contact <span>Me</span>
+</h2>
+
+<div class="row justify-content-center reveal">
+
+<div class="col-lg-7">
+
+<div class="luxury-card">
+
+<h3 class="text-center mb-4">
+Let's Connect
+</h3>
+
+<p class="text-center">
+Have a question or want to connect?
+Feel free to contact me.
+</p>
+
+<form id="contactForm">
+
+<input type="text" id="name"
+class="form-control"
+placeholder="Your Name" required>
+
+<input type="email" id="email"
+class="form-control"
+placeholder="Your Email" required>
+
+<textarea id="message" rows="5"
+class="form-control"
+placeholder="Your Message" required></textarea>
+
+<button type="submit" class="btn-gold w-100">
+Send Message <i class="bi bi-send"></i>
+</button>
+
+</form>
+
+<p class="text-center mt-4">
+<i class="bi bi-envelope gold-text"></i>
+techkrrish3@gmail.com
+</p>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3 class="gold-text">Arya Abhisek Meher</h3>
+
+<p class="mt-2">
+B.Tech CSE Student | Aspiring Developer
+</p>
+
+<p>
+© 2026 Arya Abhisek Meher. All Rights Reserved.
+</p>
+
+<a href="#home" class="gold-text text-decoration-none">
+Back to Top ↑
+</a>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// TYPING ANIMATION
+
+const words = [
+    "Web Developer",
+    "B.Tech CSE Student",
+    "Video Editor",
+    "Tech Enthusiast"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typingEffect() {
+
+    let word = words[wordIndex];
+
+    if(deleting) {
+        charIndex--;
+    } else {
+        charIndex++;
+    }
+
+    document.getElementById("typing").textContent =
+        word.substring(0, charIndex);
+
+    let speed = deleting ? 60 : 120;
+
+    if(!deleting && charIndex === word.length) {
+        deleting = true;
+        speed = 1000;
+    }
+
+    else if(deleting && charIndex === 0) {
+        deleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        speed = 400;
+    }
+
+    setTimeout(typingEffect, speed);
+}
+
+typingEffect();
+
+
+// DARK / LIGHT MODE
+
+function toggleTheme() {
+
+    document.body.classList.toggle("light");
+
+    const icon = document.querySelector("#themeBtn i");
+
+    if(document.body.classList.contains("light")) {
+        icon.className = "bi bi-sun-fill";
+    } else {
+        icon.className = "bi bi-moon-stars-fill";
+    }
+}
+
+
+// DOWNLOAD CV
+
+function downloadCV() {
+
+    const resume = `
+ARYA ABHISEK MEHER
+
+B.Tech Computer Science Engineering Student
+
+ABOUT ME:
+I am a passionate CSE student interested in technology,
+web development and creative digital experiences.
+
+SKILLS:
+HTML
+CSS
+JavaScript
+Bootstrap
+Video Editing
+
+EMAIL:
+techkrrish3@gmail.com
+
+CAREER GOAL:
+To become a skilled developer and create innovative projects.
+`;
+
+    const blob = new Blob([resume], {
+        type: "text/plain"
+    });
+
+    const url = URL.createObjectURL(blob);
+
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "Arya_Abhisek_Meher_Resume.txt";
+    link.click();
+
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+
+// CONTACT FORM
+
+document.getElementById("contactForm").addEventListener(
+    "submit", function(event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("name").value;
+        const email = document.getElementById("email").value;
+        const message = document.getElementById("message").value;
+
+        const subject = encodeURIComponent("Portfolio Contact");
+
+        const body = encodeURIComponent(
+            "Name: " + name +
+            "\nEmail: " + email +
+            "\nMessage: " + message
+        );
+
+        window.location.href =
+            "mailto:techkrrish3@gmail.com?subject=" +
+            subject + "&body=" + body;
+
+    }
+);
+
+
+// SCROLL ANIMATION
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+
+    });
+
+}, { threshold: 0.15 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+
+// MOBILE NAVBAR CLOSE
+
+document.querySelectorAll(".nav-link").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        const menu = document.getElementById("navbarMenu");
+
+        bootstrap.Collapse.getOrCreateInstance(menu).hide();
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
+
+
+
+
